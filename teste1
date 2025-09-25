@@ -1,0 +1,50 @@
+Quero que você crie uma aplicação em Python com Streamlit chamada "Planilha de Custo de Produção por Cabeça".
+Ela deve funcionar como uma planilha interativa com os seguintes recursos:
+
+Entradas de dados (via formulário ou tabela):
+
+Identificação do animal
+
+Raça / Lote
+
+Gastos: sanidade, manejo, energia, pastagem
+
+Peso inicial e peso ao abate
+
+Preço de venda por kg
+
+Cálculos automáticos:
+
+Custo total por cabeça (soma dos gastos)
+
+Receita esperada (peso ao abate × preço/kg)
+
+Lucro por cabeça (receita − custo)
+
+ROI (%) = (lucro ÷ custo) × 100
+
+Recursos inteligentes:
+
+Comparativo entre diferentes lotes ou raças (tabelas + gráficos)
+
+Ranking de animais por rentabilidade
+
+Sinalizar animais com ROI negativo ou abaixo da média (sugestão de descarte)
+
+Interface com Streamlit:
+
+Mostrar os dados em formato de tabela interativa
+
+Permitir filtros por lote ou raça
+
+Criar gráficos de barras/pizza comparando rentabilidade
+
+Botão para exportar resultados em Excel ou PDF
+
+Extras:
+
+Layout simples, limpo e intuitivo
+
+Atualização em tempo real quando o usuário altera os dados
+
+Gere o código completo em Python pronto para rodar no Streamlit (streamlit run app.py).
